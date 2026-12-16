@@ -58,7 +58,14 @@
 .whatsapp-float, .top-button { position: fixed; z-index: 24; right: 18px; bottom: 18px; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; color: white; background: #1caa78; text-decoration: none; box-shadow: var(--shadow); }
 .top-button { right: 18px; bottom: 76px; background: var(--text); border: 0; cursor: pointer; }
 .confirmation { padding: 38px 20px; text-align: center; }
+.client-card .example-visual img { object-position: center 30%; }
+.demos-heading { margin-top: 70px; }
 @keyframes drift { to { transform: translate(35px, -25px) scale(1.08); } }
 @keyframes slide-fade { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: none; } }
 @media (max-width: 820px) { .hero-grid, .contact-grid { grid-template-columns: 1fr; } .hero { min-height: auto; } .mockup { min-height: 340px; } .service-grid, .plan-grid, .example-grid, .value-grid { grid-template-columns: 1fr; } .plan-card.featured { transform: none; } .steps { grid-template-columns: 1fr 1fr; } .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .hero { padding-top: 124px; } .browser { width: 90%; } .phone { width: 125px; height: 250px; } .steps, .footer-grid { grid-template-columns: 1fr; } .notice-bar { bottom: 78px; } .whatsapp-float { bottom: 18px; } .top-button { bottom: 76px; } }
+.examples-more { display: none; }
+@media (max-width: 820px) {
+  #examples-grid:not(.show-all) .example-card:nth-child(n+4) { display: none; }
+  .examples-more:not([hidden]) { display: flex; width: 100%; margin-top: 18px; }
+}
